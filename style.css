@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f8ff;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+/* Booth container */
+#booth {
+  width: 300px;
+  margin: 20px auto;
+ 
+  position: relative;
+}
+
+/* Countdown */
+#countdown {
+  position: absolute;
+  top: 200px;             /* vertically center */
+  left: 50%;            /* horizontally center */
+  transform: translateX(-40%); /* perfect center */
+  font-size: 30px;       /* bigger countdown */
+  font-weight: 900;
+  color: #000;        
+  z-index: 20;         
+  pointer-events: none;
+  user-select: none;
+  font-family: 'Times New Roman', Times, serif; /* bold, playful font */
+}
+
+#frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 320px;
+  display:block;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#camera-area {
+  position: absolute;
+
+  z-index: 1;
+  top: 195px;     /* move down into middle frame */
+  left: 46px;
+  width: 235px;
+  height: 180px;
+
+  overflow: hidden;
+}
+
+/* Camera + image */
+video, canvas {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+video {
+  transform: scaleX(-1);
+}
+
+canvas {
+  display: none;
+}
+
+/* Buttons */
+.buttons {
+ position: absolute;
+  bottom: 100px;      /* 🔥 sticks to bottom of frame */
+  left: 50%;
+  transform: translateX(-45%);
+
+  display: flex;
+  gap: 10px;
+  z-index: 10; 
+}
+
+button {
+  margin: 5px;
+  padding: 10px 18px;
+  font-size: 15px;
+  cursor: pointer;
+
+  /* 🎀 Cute styling */
+  background: linear-gradient(135deg, #aee2ff, #c9f0ff);
+  color: #033e6b;
+  border: none;
+  border-radius: 20px;
+
+  /* soft shadow */
+  box-shadow: 0 4px 10px rgba(0, 150, 255, 0.2);
+
+  /* smooth animation */
+  transition: all 0.2s ease;
+
+  font-weight: 600;
+  font-family: 'Comic Sans MS', 'Poppins', sans-serif;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 150, 255, 0.3);
+}
+
+button:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 6px rgba(0, 150, 255, 0.2);
+}
+
+
+
